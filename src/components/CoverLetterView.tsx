@@ -54,7 +54,7 @@ export const CoverLetterView: React.FC<CoverLetterViewProps> = ({ userProfile })
   const handleGenerate = async () => {
     setLoading(true);
     try {
-      const response = await fetch('/api/career/cover-letter', {
+      const response = await fetch('https://careerpilot-ai-production-287b.up.railway.app/api/career/cover-letter', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

@@ -67,7 +67,7 @@ export const InterviewView: React.FC<InterviewViewProps> = ({ userProfile }) => 
     setEvaluation(null);
 
     try {
-      const response = await fetch('/api/career/interview-prep/generate-questions', {
+      const response = await fetch('https://careerpilot-ai-production-287b.up.railway.app/api/career/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -127,7 +127,7 @@ export const InterviewView: React.FC<InterviewViewProps> = ({ userProfile }) => 
     setEvaluation(null);
 
     try {
-      const response = await fetch('/api/career/interview-prep/evaluate-answer', {
+      const response = await fetch('https://careerpilot-ai-production-287b.up.railway.app/api/career/interview-prep/evaluate-answer', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

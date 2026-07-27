@@ -137,7 +137,7 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({ userProfile }) => {
   const handleGenerateRoadmap = async () => {
     setLoading(true);
     try {
-      const response = await fetch('/api/career/roadmap', {
+      const response = await fetch('https://careerpilot-ai-production-287b.up.railway.app/api/career/roadmap', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

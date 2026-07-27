@@ -63,7 +63,7 @@ ${userProfile.name}`,
   const handleFetchInsights = async () => {
     setLoading(true);
     try {
-      const response = await fetch('/api/career/salary-insights', {
+      const response = await fetch('https://careerpilot-ai-production-287b.up.railway.app/api/career/salary-insights', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

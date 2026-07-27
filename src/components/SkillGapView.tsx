@@ -180,7 +180,7 @@ export const SkillGapView: React.FC<SkillGapViewProps> = ({ userProfile }) => {
         .map((s) => s.trim())
         .filter(Boolean);
 
-      const response = await fetch('/api/career/skill-gap', {
+      const response = await fetch('https://careerpilot-ai-production-287b.up.railway.app/api/career/skill-gap', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

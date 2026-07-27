@@ -106,7 +106,7 @@ export const StudyPlannerView: React.FC<StudyPlannerViewProps> = ({ userProfile 
     setLoading(true);
 
     try {
-      const response = await fetch('/api/career/study-plan/generate', {
+      const response = await fetch('https://careerpilot-ai-production-287b.up.railway.app/api/career/study-plan/generate', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
