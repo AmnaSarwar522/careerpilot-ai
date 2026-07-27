@@ -1,0 +1,6 @@
+{
+  "name": "CareerPilot AI",
+  "description": "AI-Powered Career Coach for Students, Graduates, and Job Seekers featuring Resume Optimization, Mock Interviews, Custom Roadmaps, and Salary Negotiation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
